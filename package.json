@@ -1,0 +1,17 @@
+{
+  "name": "@vankos/prakt3",
+  "version": "1.0.1",
+  "main": "index.js",
+  "description": "Prakt3",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vankos/prakt3.git"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
